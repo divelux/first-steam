@@ -9,6 +9,7 @@ It is a dark November evening. You have a note from a friend that says "Shower. 
 - About 15 minutes for one playthrough, five endings
 - Choices only, no typing; keys 1–9 pick a choice
 - Progress and found endings are saved in your browser (localStorage)
+- IFDB: https://ifdb.org/viewgame?id=85gxyybfmqzo9rve
 - One self-contained HTML file, works offline (web fonts are optional)
 
 The story is about manners more than heat: shower first, sit on a towel, close the door, keep your voice down, ask before you throw water on the stones, drink water, cool off, and leave while it still feels good. The people and places are made up. It is a story, not health advice.
